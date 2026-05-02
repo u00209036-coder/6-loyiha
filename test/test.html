@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./test/test.css">
+</head>
+<body>
+    <section class="d">
+        <div class="card">
+
+<!-- From Uiverse.io by andrew-demchenk0 --> 
+<label class="container">
+  <input type="checkbox">
+  <svg id="Glyph" version="1.1" viewBox="0 0 32 32" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path d="M29.845,17.099l-2.489,8.725C26.989,27.105,25.804,28,24.473,28H11c-0.553,0-1-0.448-1-1V13  c0-0.215,0.069-0.425,0.198-0.597l5.392-7.24C16.188,4.414,17.05,4,17.974,4C19.643,4,21,5.357,21,7.026V12h5.002  c1.265,0,2.427,0.579,3.188,1.589C29.954,14.601,30.192,15.88,29.845,17.099z" id="XMLID_254_"></path><path d="M7,12H3c-0.553,0-1,0.448-1,1v14c0,0.552,0.447,1,1,1h4c0.553,0,1-0.448,1-1V13C8,12.448,7.553,12,7,12z   M5,25.5c-0.828,0-1.5-0.672-1.5-1.5c0-0.828,0.672-1.5,1.5-1.5c0.828,0,1.5,0.672,1.5,1.5C6.5,24.828,5.828,25.5,5,25.5z" id="XMLID_256_"></path></svg>
+</label>
+<h1>Lorem ipsum </h1>
+        </div>
+    </section>
+
+
+    <div class="p-8 font-sans">
+  
+  <div class="flex space-x-4 mb-6">
+    <button onclick="changeTab(this, 'text-1')" class="tab-btn w-64 py-3 px-4 text-center border-b-4 border-blue-600 text-blue-600 font-bold transition-all bg-blue-50">
+      Вариант 1
+    </button>
+    
+    <button onclick="changeTab(this, 'text-2')" class="tab-btn w-64 py-3 px-4 text-center border-b-4 border-transparent text-gray-500 font-medium hover:text-blue-600 transition-all">
+      Вариант 2
+    </button>
+
+    <button onclick="changeTab(this, 'text-3')" class="tab-btn w-64 py-3 px-4 text-center border-b-4 border-transparent text-gray-500 font-medium hover:text-blue-600 transition-all">
+      Вариант 3
+    </button>
+  </div>
+
+  <div class="p-6 bg-gray-50 rounded-lg shadow-inner min-h-[100px]">
+    <div id="text-1" class="tab-content block">
+      <h2 class="text-xl font-bold text-blue-800 mb-2">Текст первого блока</h2>
+      <p class="text-gray-600">Здесь ты можешь написать всё, что угодно. Этот текст появляется, когда нажата первая кнопка.</p>
+    </div>
+
+    <div id="text-2" class="tab-content hidden">
+      <h2 class="text-xl font-bold text-blue-800 mb-2">Второй вариант текста</h2>
+      <p class="text-gray-600">А тут уже совсем другое описание. Магия клика в действии!</p>
+    </div>
+
+    <div id="text-3" class="tab-content hidden">
+      <h2 class="text-xl font-bold text-blue-800 mb-2">Третий заголовок</h2>
+      <p class="text-gray-600">Тут твой рандомный текст №3. Меняй его как хочешь в HTML коде.</p>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function changeTab(element, contentId) {
+    // 1. Скрываем все тексты
+    document.querySelectorAll('.tab-content').forEach(content => {
+        content.classList.replace('block', 'hidden');
+    });
+
+    // 2. Убираем активный стиль у всех кнопок
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('border-blue-600', 'text-blue-600', 'font-bold', 'bg-blue-50');
+        btn.classList.add('border-transparent', 'text-gray-500', 'font-medium');
+    });
+
+    // 3. Показываем нужный текст
+    document.getElementById(contentId).classList.replace('hidden', 'block');
+
+    // 4. Красим нажатую кнопку в синий
+    element.classList.add('border-blue-600', 'text-blue-600', 'font-bold', 'bg-blue-50');
+    element.classList.remove('border-transparent', 'text-gray-500', 'font-medium');
+}
+</script>
+</body>
+</html>

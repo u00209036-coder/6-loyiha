@@ -1,0 +1,54 @@
+/* From Uiverse.io by andrew-demchenk0 */ 
+.container input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+.container {
+  display: block;
+  position: relative;
+  cursor: pointer;
+  user-select: none;
+}
+
+svg {
+  position: relative;
+  top: 0;
+  left: 0;
+  height: 50px;
+  width: 50px;
+  transition: all 0.3s;
+  fill: #666;
+}
+
+svg:hover {
+  transform: scale(1.1) rotate(-10deg);
+}
+
+.container input:checked ~ svg {
+  fill: #2196F3;
+}
+
+.card{
+    width: 200px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content:center ;
+    align-items: center;
+    box-shadow: 5px 2px 5px 2px #000;
+    border-radius: 20px;
+  
+}   
+.d{
+
+   border-radius:20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    justify-content: center;
+
+}
