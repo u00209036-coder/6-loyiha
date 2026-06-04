@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-
+<link rel="stylesheet" href="./html.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="./css/style.css" />
     <link
@@ -40,7 +40,7 @@
       </section>
     </main>
 
-    <header class="bg-[#091242] py-[40px]">
+    <header id="head" class="bg-[#091242] py-[40px]">
       <div class="container mx-auto flex justify-between items-center p-[20px]">
         <img src="./img/Logo.svg" alt="" />
         <ul class="flex gap-[40px] max-[1092px]:hidden">
@@ -153,11 +153,11 @@
           <div class="py-5 overflow-y-auto">
             <ul class="space-y-2 font-medium">
               <li
-                class="text-[#fff] bg-[#091242] hover:border-[2px] border-solid border-[#fff] rounded-[20px]"
+                class="text-[#fff] bg-[#091242] hover:border-[2px] border-solid border-[fff] rounded-[20px]"
               >
                 <a
                   href="/index.html"
-                  class="hover:border-b-[2px] border-b-solid border-b-[orange] transition-all-[0.3s]"
+                  class="border-b-[2px] border-b-solid border-b-[Transporting] transition-all-[0.3s]"
                   ><div class="p-5">Home</div></a
                 >
               </li>
@@ -242,7 +242,7 @@
               <a
                 class="hover:border-b-[2px] border-b-solid border-b-[orange] transition-all-[0.3s]"
                 href="./pages/about.html"
-                >Aboud</a
+                >About</a
               >
             </li>
             <li>
@@ -481,6 +481,7 @@
         <div  data-aos="zoom-in" class="grid grid-cols-1 md:grid-cols-3 xl:grid-cols-5 gap-[18px]">
           <div data-aos="zoom-in" class="hover:scale-105 transition-[0.3s]">
             <img src="./img/1 (1).png " alt="" />
+
           </div>
           <div data-aos="zoom-in" class="hover:scale-105 transition-[0.3s]">
             <img src="./img/2.png " alt="" />
@@ -1119,7 +1120,7 @@
         </div>
         <br />
         <center>
-          <a href="">
+          <a href="./pages/News.html">
             <button data-aos="zoom-in"
               class="bg-[#1C1F35] hover:bg-[#000] transition-[0.3s] text-[#fff] w-[194px] hover:scale-110 h-[60px] text-[center]"
             >
@@ -1262,6 +1263,17 @@
         <br />
       </section>
     </main>
+
+   
+      <button class="btn-scroll hidden p-[10px] flex justify-center items-center rounded-full bg-[#1C1F35E8] fixed bottom-[200px] right-[30px]">
+ <a href="#head" class="">
+<svg class="w-10 h-10 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="none" viewBox="0 0 24 24">
+  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 15 7-7 7 7"/>
+</svg>
+</a>
+      </button>
+
+
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
 
@@ -1269,5 +1281,6 @@
     <script>
   AOS.init();
 </script>
+<script src="./js/index.js"></script>
   </body>
 </html>

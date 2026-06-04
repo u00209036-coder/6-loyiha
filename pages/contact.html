@@ -4,14 +4,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="../html.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css">
         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body>
-    
-<header class="bg-[#091242] py-[40px]">
-    <div class="container mx-auto flex justify-between items-center">
+        <main class="id">
+      <section class="">
+        <div class="loading">
+          <!-- From Uiverse.io by chase2k25 -->
+          <div class="cards">
+            <div class="card">
+              <div class="face front"></div>
+              <div class="face back"></div>
+            </div>
+            <div class="card">
+              <div class="face front"></div>
+              <div class="face back"></div>
+            </div>
+            <div class="card">
+              <div class="face front"></div>
+              <div class="face back"></div>
+            </div>
+            <div class="card">
+              <div class="face front"></div>
+              <div class="face back"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+<header id="head" class="bg-[#091242] py-[40px]">
+    <div class="container mx-auto flex justify-between items-center p-[20px]">
         <img src="../img/Logo.svg" alt="">
         <ul class="flex gap-[40px] max-[1191px]:hidden">
             <li>
@@ -503,11 +529,53 @@
                     <li data-aos="zoom-in">500 Km</li>
                     <li data-aos="zoom-in">Real-time rate shopping</li>
                   </ul>
-                  <button data-aos="zoom-in" class="w-[194px] h-[60px] text-[#fff] bg-[#1C1F35] hover:bg-[#FFB629] hover:scale-115  transition-[0.3s] hover:text-[#000]">Choose Plan</button>
+                  <button data-modal-target="default-modal" data-modal-toggle="default-modal" class="text-white w-[194px] h-[60px] text-[#000] bg-[#FFB629]  hover:scale-115  transition-[0.3s] focus:ring-4 focus:ring-brand-medium shadow-xs  leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none " type="button">
+  Choose Plan
+</button>
+
+<!-- Main modal -->
+<div id="default-modal" tabindex="-1" aria-hidden="true" class="hidden overflow-y-auto overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full backdrop-blur-[10px] backdrop-blur-[#000]/50">
+    <div class="relative p-4 w-full max-w-2xl max-h-full">
+        <!-- Modal content -->
+        <div class="relative bg-[#041C3780] border-[#000] border-[2px] backdrop-blur-[10px]  rounded-base shadow-sm p-4 md:p-6">
+            <!-- Modal header -->
+            <div class="flex items-center justify-between border-b border-default pb-4 md:pb-5">
+                <h3 class="text-lg font-medium text-heading text-[#fff]">
+                    Choose Plan
+                </h3>
+                <button type="button" class="text-body bg-transparent hover:bg-neutral-tertiary hover:text-heading rounded-base text-sm w-9 h-9 ms-auto inline-flex justify-center items-center" data-modal-hide="default-modal">
+                    <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+                    <span class="sr-only">Close modal</span>
+                </button>
+            </div>
+            <!-- Modal body -->
+            <div class="space-y-4 md:space-y-6 py-4 md:py-6">
+             <form class="flex flex-col gap-[20px]">
+              <input type="email" name="" id="" placeholder="Email" class="bg-[#091242] text-[#fff] border none h-[60px]" required>
+              <input type="password" name="" id="" placeholder="Password" class="bg-[#091242] text-[#fff] border none h-[60px]" required>
+                  <select name="" id="" class="text-[#fff] bg-[#091242] h-[60px]" required>
+                    <option value="35$/month-Basic">35$/month-Basic</option>
+                    <option value="59$/month-Standart">59$/month-Standart</option>
+                    <option value="89$/month-Premium">89$/month-Premium</option>
+                  </select>
+                  <br>
+                  
+                  <label class="text-[#fff]">
+    <input type="checkbox" class="bg-[#091242] text-[#fff]" required>
+    I agree to the Terms of Use and  <center> Privacy policy </center> </label>
+                  <center> <button type="submit" class="w-[194px] h-[60px] text-[#000] bg-[#fff] hover:bg-[#FFB629] hover:scale-115  transition-[0.3s] hover:text-[#000]">
+                      Buy Pricing
+                  </button></center>
+                 
+             </form>
+            </div>
+        </div>
+    </div>
+</div>
                 </div>
 
                 <div class="max-w-[380px] py-[60px] px-[93px] flex flex-col gap-[35px] items-center bg-[#091242]">
-                     <h1 data-aos="zoom-in" class="text-[30px] text-[#fff]">Basic</h1>
+                     <h1 data-aos="zoom-in" class="text-[30px] text-[#fff]">Standart</h1>
                   <h1 data-aos="zoom-in" class="text-[85px] text-[#fff]">59$<small class="text-[22px] text-[#fff]">/month</small></h1>
                   <ul class="text-[20px] text-[#fff] flex flex-col gap-[17px] cursor-defult">
                     <li data-aos="zoom-in">Single Truck</li>
@@ -515,11 +583,53 @@
                     <li data-aos="zoom-in">500 Km</li>
                     <li data-aos="zoom-in">Real-time rate shopping</li>
                   </ul>
-                  <button data-aos="zoom-in" class="w-[194px] h-[60px] text-[#000] bg-[#FFB629]  hover:scale-115  transition-[0.3s] ">Choose Plan</button>
+                  <button data-modal-target="default-modal" data-modal-toggle="default-modal" class="text-white w-[194px] h-[60px] text-[#000] bg-[#FFB629]  hover:scale-115  transition-[0.3s] focus:ring-4 focus:ring-brand-medium shadow-xs  leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none " type="button">
+  Choose Plan
+</button>
+
+<!-- Main modal -->
+<div id="default-modal" tabindex="-1" aria-hidden="true" class="hidden overflow-y-auto overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full backdrop-blur-[10px] backdrop-blur-[#000]/50">
+    <div class="relative p-4 w-full max-w-2xl max-h-full">
+        <!-- Modal content -->
+        <div class="relative bg-[#041C3780] border-[#000] border-[2px] backdrop-blur-[10px]  rounded-base shadow-sm p-4 md:p-6">
+            <!-- Modal header -->
+            <div class="flex items-center justify-between border-b border-default pb-4 md:pb-5">
+                <h3 class="text-lg font-medium text-heading text-[#fff]">
+                    Choose Plan
+                </h3>
+                <button type="button" class="text-body bg-transparent hover:bg-neutral-tertiary hover:text-heading rounded-base text-sm w-9 h-9 ms-auto inline-flex justify-center items-center" data-modal-hide="default-modal">
+                    <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+                    <span class="sr-only">Close modal</span>
+                </button>
+            </div>
+            <!-- Modal body -->
+            <div class="space-y-4 md:space-y-6 py-4 md:py-6">
+             <form class="flex flex-col gap-[20px]">
+              <input type="email" name="" id="" placeholder="Email" class="bg-[#091242] text-[#fff] border none h-[60px]" required>
+              <input type="password" name="" id="" placeholder="Password" class="bg-[#091242] text-[#fff] border none h-[60px]" required>
+                  <select name="" id="" class="text-[#fff] bg-[#091242] h-[60px]" required>
+                    <option value="35$/month-Basic">35$/month-Basic</option>
+                    <option value="59$/month-Standart">59$/month-Standart</option>
+                    <option value="89$/month-Premium">89$/month-Premium</option>
+                  </select>
+                  <br>
+                  
+                  <label class="text-[#fff]">
+    <input type="checkbox" class="bg-[#091242] text-[#fff]" required>
+    I agree to the Terms of Use and  <center> Privacy policy </center> </label>
+                  <center> <button type="submit" class="w-[194px] h-[60px] text-[#000] bg-[#fff] hover:bg-[#FFB629] hover:scale-115  transition-[0.3s] hover:text-[#000]">
+                      Buy Pricing
+                  </button></center>
+                 
+             </form>
+            </div>
+        </div>
+    </div>
+</div>
                 </div>
             
                 <div class="max-w-[380px] py-[60px] px-[93px] flex flex-col gap-[35px] items-center bg-[#F4F4F4] lg:grid-span-3">
-                     <h1 data-aos="zoom-in" class="text-[30px] ">Basic</h1>
+                     <h1 data-aos="zoom-in" class="text-[30px] ">Premium</h1>
                   <h1 data-aos="zoom-in" class="text-[85px]">89$<small class="text-[22px]">/month</small></h1>
                   <ul class="text-[20px] flex flex-col gap-[17px] cursor-defult">
                     <li data-aos="zoom-in">Double Truck</li>
@@ -527,7 +637,49 @@
                     <li data-aos="zoom-in">Unlimitted</li>
                     <li data-aos="zoom-in">Real-time rate shopping</li>
                   </ul>
-                  <button data-aos="zoom-in" class="w-[194px] h-[60px] text-[#fff] bg-[#1C1F35] hover:bg-[#FFB629] hover:scale-115  transition-[0.3s] hover:text-[#000]">Choose Plan</button>
+<button data-modal-target="default-modal" data-modal-toggle="default-modal" class="text-white w-[194px] h-[60px] text-[#000] bg-[#FFB629]  hover:scale-115  transition-[0.3s] focus:ring-4 focus:ring-brand-medium shadow-xs  leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none " type="button">
+  Choose Plan
+</button>
+
+<!-- Main modal --> 
+<div id="default-modal" tabindex="-1" aria-hidden="true" class="hidden overflow-y-auto overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full backdrop-blur-[10px] backdrop-blur-[#000]/50">
+    <div class="relative p-4 w-full max-w-2xl max-h-full">
+        <!-- Modal content -->
+        <div class="relative bg-[#041C3780] border-[#000] border-[2px] backdrop-blur-[10px]  rounded-base shadow-sm p-4 md:p-6">
+            <!-- Modal header -->
+            <div class="flex items-center justify-between border-b border-default pb-4 md:pb-5">
+                <h3 class="text-lg font-medium text-heading text-[#fff]">
+                    Choose Plan
+                </h3>
+                <button type="button" class="text-body bg-transparent hover:bg-neutral-tertiary hover:text-heading rounded-base text-sm w-9 h-9 ms-auto inline-flex justify-center items-center" data-modal-hide="default-modal">
+                    <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/></svg>
+                    <span class="sr-only">Close modal</span>
+                </button>
+            </div>
+            <!-- Modal body -->
+            <div class="space-y-4 md:space-y-6 py-4 md:py-6">
+             <form class="flex flex-col gap-[20px]">
+              <input type="email" name="" id="" placeholder="Email" class="bg-[#091242] text-[#fff] border none h-[60px]" required>
+              <input type="password" name="" id="" placeholder="Password" class="bg-[#091242] text-[#fff] border none h-[60px]" required>
+                  <select name="" id="" class="text-[#fff] bg-[#091242] h-[60px]" required>
+                    <option value="35$/month-Basic">35$/month-Basic</option>
+                    <option value="59$/month-Standart">59$/month-Standart</option>
+                    <option value="89$/month-Premium">89$/month-Premium</option>
+                  </select>
+                  <br>
+                  
+                  <label class="text-[#fff]">
+    <input type="checkbox" class="bg-[#091242] text-[#fff]" required>
+    I agree to the Terms of Use and  <center> Privacy policy </center> </label>
+                  <center> <button type="submit" class="w-[194px] h-[60px] text-[#000] bg-[#fff] hover:bg-[#FFB629] hover:scale-115  transition-[0.3s] hover:text-[#000]">
+                      Buy Pricing
+                  </button></center>
+                 
+             </form>
+            </div>
+        </div>
+    </div>
+</div>
                 </div>
 
             </div>
@@ -948,6 +1100,13 @@
         <br />
       </section>
     </main>
+      <button class="btn-scroll hidden p-[10px] flex justify-center items-center rounded-full bg-[#1C1F35E8] fixed bottom-[30px] right-[30px]">
+ <a href="#head" class="">
+<svg class="w-10 h-10 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="none" viewBox="0 0 24 24">
+  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 15 7-7 7 7"/>
+</svg>
+</a>
+      </button>
 <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
 
 
@@ -956,5 +1115,6 @@
 <script>
   AOS.init();
 </script>
+<script src="../js/contact.js"></script>
 </body>
 </html>

@@ -4,15 +4,42 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <link rel="stylesheet" href="../html.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link
       href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="../css/style.css">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
   <body>
-    <header class="bg-[#091242] py-[40px]">
+        <main class="id">
+      <section class="">
+        <div class="loading">
+          <!-- From Uiverse.io by chase2k25 -->
+          <div class="cards">
+            <div class="card">
+              <div class="face front"></div>
+              <div class="face back"></div>
+            </div>
+            <div class="card">
+              <div class="face front"></div>
+              <div class="face back"></div>
+            </div>
+            <div class="card">
+              <div class="face front"></div>
+              <div class="face back"></div>
+            </div>
+            <div class="card">
+              <div class="face front"></div>
+              <div class="face back"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <header id="head" class="bg-[#091242] py-[40px]">
       <div class="container mx-auto flex justify-between items-center p-[20px]">
         <img src="../img/Logo.svg" alt="" />
         <ul class="flex gap-[40px] max-[1092px]:hidden">
@@ -212,7 +239,7 @@
               <a
                 class="hover:border-b-[2px] border-b-solid border-b-[orange] transition-all-[0.3s]"
                 href="./about.html"
-                >Aboud</a
+                >About</a
               >
             </li>
             <li>
@@ -986,6 +1013,13 @@ Sed ut perspiciatis, unde omnis iste natus error sit voluptatem accusantium dolo
         <br />
       </section>
     </main>
+      <button class="btn-scroll hidden p-[10px] flex justify-center items-center rounded-full bg-[#1C1F35E8] fixed bottom-[30px] right-[30px]">
+ <a href="#head" class="">
+<svg class="w-10 h-10 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="none" viewBox="0 0 24 24">
+  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 15 7-7 7 7"/>
+</svg>
+</a>
+      </button>
     <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
 
 
@@ -994,5 +1028,6 @@ Sed ut perspiciatis, unde omnis iste natus error sit voluptatem accusantium dolo
 <script>
   AOS.init();
 </script>
+<script src="../js/servise.js"></script>
   </body>
 </html>
